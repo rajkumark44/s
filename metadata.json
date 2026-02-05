@@ -1,0 +1,7 @@
+{
+  "name": "SylvanGuard: Sound Sensing AI",
+  "description": "An environmental monitoring system using Gemini 2.5 Native Audio to detect chainsaws, tree cutting, and human voices in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
